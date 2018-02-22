@@ -5,4 +5,4 @@ Welcome to the Clementine's GDD!
 * [Moodboard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
 * [Logic Support & tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
-* [Look & feel](https://github.com/estebanmi/Dark-Twins/wiki/Look-&-Feel)
+* [Look & feel](https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel)
