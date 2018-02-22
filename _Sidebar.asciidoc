@@ -8,6 +8,6 @@
 * https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision[Game Vision]
 * https://github.com/estebanmi/ClementineGDD/wiki/Core-Gameplay[Core Gameplay]
 * https://github.com/estebanmi/ClementineGDD/wiki/Moodboard[MoodBoard]
-* [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
-* [Logic Support & tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
-* [Look & feel](https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel)
+* https://github.com/estebanmi/ClementineGDD/wiki/Background[Background]
+* https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools[Logic Support & Tools]
+* https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel[Look & Feel]
