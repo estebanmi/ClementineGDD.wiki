@@ -1,6 +1,6 @@
 Welcome to the Clementine's GDD! 
 
-* [Game vision](https://github.com/estebanmi/Dark-Twins/wiki/Game-Vision)
+* [Game vision](https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision)
 * [Core gameplay](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay) 
 * [Mood board](https://github.com/estebanmi/Dark-Twins/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/Dark-Twins/wiki/Background-(Lore))
