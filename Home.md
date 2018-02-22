@@ -4,5 +4,5 @@ Welcome to the Clementine's GDD!
 * [Core gameplay](https://github.com/estebanmi/ClementineGDD/wiki/Core-Gameplay) 
 * [Moodboard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
-* [Logic Support & tools](https://github.com/estebanmi/Dark-Twins/wiki/Logic-Support-&-Tools)
+* [Logic Support & tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
 * [Look & feel](https://github.com/estebanmi/Dark-Twins/wiki/Look-&-Feel)
