@@ -1,14 +1,14 @@
 
 **Clementine GDD**
 
-* https://github.com/estebanmi/ClementineGDD/wiki[Home]
+* [Home](https://github.com/estebanmi/ClementineGDD/wiki)
 
 
 **Content**
 
-* https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision[Game Vision]
-* https://github.com/estebanmi/ClementineGDD/wiki/Core-Gameplay[Core Gameplay]
-* https://github.com/estebanmi/ClementineGDD/wiki/Moodboard[MoodBoard]
-* https://github.com/estebanmi/ClementineGDD/wiki/Background[Background]
-* https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools[Logic Support & Tools]
-* https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel[Look & Feel]
+* [Game Vision](https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision)
+* [Core Gameplay](https://github.com/estebanmi/ClementineGDD/wiki/Core-Gameplay)
+* [MoodBoard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
+* [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
+* [Logic Support & Tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
+* [Look & Feel](https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel)
