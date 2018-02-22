@@ -1,6 +1,6 @@
-**Clementine GDD GDD**
+**Clementine GDD**
 
-* [Home](https://github.com/estebanmi/ClementineGDD/wiki)
+* https://github.com/estebanmi/ClementineGDD/wiki[Home]
 
 **Content**
 
