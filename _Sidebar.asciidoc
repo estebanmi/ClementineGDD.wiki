@@ -4,7 +4,7 @@
 
 **Content**
 
-* https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision[Game Vision]
+* [Game Vision](https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision)
 * [Core gameplay](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay) 
 * [Mood board](https://github.com/estebanmi/Dark-Twins/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/Dark-Twins/wiki/Background-(Lore))
