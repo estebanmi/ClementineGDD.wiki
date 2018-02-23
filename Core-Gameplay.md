@@ -1,6 +1,6 @@
 * [Camera](https://github.com/estebanmi/ClementineGDD/wiki/Camera)
-* Clementine
-* Cat
-* City
-* Puzzles
-* Centiped
+* [Clementine](https://github.com/estebanmi/ClementineGDD/wiki/Clementine)
+* [Cat](https://github.com/estebanmi/ClementineGDD/wiki/Cat)
+* [City](https://github.com/estebanmi/ClementineGDD/wiki/City)
+* [Puzzles](https://github.com/estebanmi/ClementineGDD/wiki/Puzzles)
+* [Centiped](https://github.com/estebanmi/ClementineGDD/wiki/Centiped)
