@@ -1,8 +1,8 @@
-Controls
+**Controls**
 * Movement
 * Action
 
-Status
+**Status**
 * Collectibles
 * Damage
 * Death(Only BossFight)
