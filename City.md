@@ -8,16 +8,16 @@
 
 
 * Usable Objects
- * Climb boxes
- * Fall edges
- * Mall carts
+  * Climb boxes
+  * Fall edges
+  * Mall carts
 
 * None-usable Objects
- * Buildings
- * Trees
- * Lampposts
- * Trash
- * Swings
+  * Buildings
+  * Trees
+  * Lampposts
+  * Trash
+  * Swings
 
 * Flashback Events
 
