@@ -8,6 +8,13 @@
 
 * [Game Vision](https://github.com/estebanmi/ClementineGDD/wiki/Game-Vision)
 * [Core Gameplay](https://github.com/estebanmi/ClementineGDD/wiki/Core-Gameplay)
+   * [Camera](https://github.com/estebanmi/ClementineGDD/wiki/Camera)
+   * [Clementine](https://github.com/estebanmi/ClementineGDD/wiki/Clementine)
+   * [Cat](https://github.com/estebanmi/ClementineGDD/wiki/Cat)
+   * [City](https://github.com/estebanmi/ClementineGDD/wiki/City)
+   * [Puzzles](https://github.com/estebanmi/ClementineGDD/wiki/Puzzles)
+   * [Centiped](https://github.com/estebanmi/ClementineGDD/wiki/Centiped)
+
 * [MoodBoard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
 * [Logic Support & Tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
