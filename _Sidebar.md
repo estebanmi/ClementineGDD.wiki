@@ -11,9 +11,10 @@
    * [Camera](https://github.com/estebanmi/ClementineGDD/wiki/Camera)
    * [Clementine](https://github.com/estebanmi/ClementineGDD/wiki/Clementine)
    * [Cat](https://github.com/estebanmi/ClementineGDD/wiki/Cat)
+   * [Centiped](https://github.com/estebanmi/ClementineGDD/wiki/Centiped)
    * [City](https://github.com/estebanmi/ClementineGDD/wiki/City)
    * [Puzzles](https://github.com/estebanmi/ClementineGDD/wiki/Puzzles)
-   * [Centiped](https://github.com/estebanmi/ClementineGDD/wiki/Centiped)
+   
 
 * [MoodBoard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
