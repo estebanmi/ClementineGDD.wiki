@@ -16,7 +16,7 @@
    * [Puzzles](https://github.com/estebanmi/ClementineGDD/wiki/Puzzles)
    
 
-* [MoodBoard](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
+* [Mood Board](https://github.com/estebanmi/ClementineGDD/wiki/Moodboard)
 * [Background](https://github.com/estebanmi/ClementineGDD/wiki/Background)
 * [Logic Support & Tools](https://github.com/estebanmi/ClementineGDD/wiki/Logic-support-&-tools)
 * [Look & Feel](https://github.com/estebanmi/ClementineGDD/wiki/Look-&-Feel)
