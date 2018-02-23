@@ -3,7 +3,7 @@
 * Action
 
 **Status**
-* Collectibles
+* Halo fragments
 * Damage
 * Death(Only BossFight)
 * Visual feedback
