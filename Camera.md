@@ -2,7 +2,7 @@
 * Static Cameras
 * Strafe Cameras
 
-![](https://youtu.be/qc62fCzDlsg)
+[Sample](https://youtu.be/qc62fCzDlsg)
 
 ***
 
