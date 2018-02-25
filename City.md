@@ -19,5 +19,4 @@
   * Trash
   * Swings
 
-* Flashback Events
 
