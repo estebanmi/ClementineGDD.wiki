@@ -19,3 +19,32 @@
 * Gravity = 5
 
 ![](https://image.ibb.co/d1UmYS/Capsule.jpg)
+
+***
+
+### Action Button
+
+***
+### Activation Sphere Collider
+
+***
+
+### FX Sphere Collider
+
+***
+
+### Hit Status
+
+***
+
+### Light Footprints
+
+***
+
+### Halo fragments
+
+***
+
+### Death(Only BossFight)
+
+
