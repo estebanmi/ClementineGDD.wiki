@@ -24,6 +24,11 @@
 
 ### Action Button
 
+Only one button can be pressed in the game. It performs an action depending on where Clementine is located and facing.
+* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions.
+
+![](https://image.ibb.co/nMRVSn/Push.jpg)
+
 ***
 ### Activation Sphere Collider
 
