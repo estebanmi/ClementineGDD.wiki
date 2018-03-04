@@ -1,10 +1,11 @@
-**Controls**
-* Movement
-* Action
 
-**Status**
+* Movement
+* Action Button
+* Activation Sphere Collider
+* FX Sphere Collider
+* Hit Status
+* Light Footprints
 * Halo fragments
-* Damage
 * Death(Only BossFight)
 
 
