@@ -46,6 +46,7 @@ Activation Sphere Collider
 * The light value goes from 0 to 100 over 3 sec
 * If not reached 3 sec it falls slowly to 0
 * If reached 3 sec the value (100) remains forever and the puzzle can be solved
+* Also gathers collectable items (coins)
 
 FX Sphere Collider
 
