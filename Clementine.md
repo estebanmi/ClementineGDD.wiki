@@ -25,7 +25,7 @@
 ### Action Button
 
 Only one button can be pressed in the game. It performs an action depending on where Clementine is located and facing.
-* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions.
+* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions. Clementine's run speed is reduced to 1.3 while pushing (1 during hit status).
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
@@ -34,6 +34,8 @@ Only one button can be pressed in the game. It performs an action depending on w
 ![](https://image.ibb.co/nFbKL7/Climbing.jpg)
 
 ![](https://image.ibb.co/ef6Tf7/Climbing_Colliders.jpg)
+
+**Objects are climbeable or pusheable, NOT both**
 
 ***
 ### Activation Sphere Collider
