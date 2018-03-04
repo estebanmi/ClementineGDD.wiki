@@ -6,5 +6,14 @@
 * Halo fragments
 * Damage
 * Death(Only BossFight)
-* Visual feedback
 
+
+***
+
+
+### Movement
+
+* Camera relative controls. The current camera's local axis manage Clementine's direction 
+* Run Speed = 3
+* Gravity = 5
+![](https://image.ibb.co/d1UmYS/Capsule.jpg)
