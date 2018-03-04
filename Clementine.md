@@ -57,15 +57,22 @@ FX Sphere Collider
 
 ***
 
-### FX Sphere Collider
-
-***
-
 ### Hit Status
+
+* Being Hit makes Clementine flickering and reduces her run speed to 2 for 4 sec
+* A second Hit reduces run speed to 1.5 and resets the duration (4 sec)
+* Any more Hit = Second Hit 
+
+![](https://image.ibb.co/ks6QtS/Hit.jpg)
 
 ***
 
 ### Light Footprints
+
+Clementine leaves light footprints behind her. Remains 3 sec each
+While in Hit Status a blood trail form light footprints
+
+![](https://image.ibb.co/mnf1YS/Footprints.jpg)
 
 ***
 
