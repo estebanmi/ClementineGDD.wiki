@@ -69,8 +69,8 @@ FX Sphere Collider
 
 ### Light Footprints
 
-Clementine leaves light footprints behind her. Remains 3 sec each
-While in Hit Status a blood trail form light footprints
+* Clementine leaves light footprints behind her. Remains 3 sec each
+* While in Hit Status a blood trail form light footprints
 
 ![](https://image.ibb.co/mnf1YS/Footprints.jpg)
 
