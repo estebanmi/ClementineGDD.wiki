@@ -25,7 +25,7 @@
 ### Action Button
 
 Only one button can be pressed in the game. It performs an action depending on where Clementine is located and facing.
-* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions. Clementine's run speed is reduced to 1.3 while pushing (1 during hit status).
+* **Push:** The player can push some objects to solve puzzles. These objects can be pushed in 1, 2, 3 or 4 directions. Clementine's run speed is reduced to 1.5 while pushing (1 during hit status).
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
@@ -38,7 +38,22 @@ Only one button can be pressed in the game. It performs an action depending on w
 **Objects are climbeable or pusheable, NOT both**
 
 ***
-### Activation Sphere Collider
+### Sphere Colliders
+
+Activation Sphere Collider
+
+* Triggers Puzzle Spotlights after 3 sec overlapping
+* The light value goes from 0 to 100 over 3 sec
+* If not reached 3 sec it falls slowly to 0
+* If reached 3 sec the value (100) remains forever and the puzzle can be solved
+
+FX Sphere Collider
+
+* Any light off overlapped flickers 1 sec. After that, if still overlapping, it turns on
+* Any light on overlapped flickers 1 sec. After that, if still overlapping, it flickers randomly less often (between 2-5 sec)
+* Any electronic gadget overlapped flickers 1 sec. After that, if still overlapping, begins animation and sound 
+
+![](https://image.ibb.co/jzCqtS/Sphere_Colliders.jpg)
 
 ***
 
