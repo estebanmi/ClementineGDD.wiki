@@ -29,6 +29,12 @@ Only one button can be pressed in the game. It performs an action depending on w
 
 ![](https://image.ibb.co/nMRVSn/Push.jpg)
 
+* **Climb:** The player can climb 1 m heights
+
+![](https://image.ibb.co/nFbKL7/Climbing.jpg)
+
+![](https://image.ibb.co/ef6Tf7/Climbing_Colliders.jpg)
+
 ***
 ### Activation Sphere Collider
 
